@@ -46,7 +46,7 @@ export default function Home() {
             <a className="primary" href="https://drive.google.com/file/d/13L_iAJRNKUhpuBkrDpdpjp1_rex316gM/view?usp=sharing">Resume PDF ↗</a>
             <a href="https://www.linkedin.com/in/chaitanya-allamsetti">LinkedIn ↗</a>
             <a href="https://github.com/Chaitanya1339">GitHub ↗</a>
-            <a href="mailto:your.email@example.com">Email ↗</a>
+            <a href="mailto:a65.chaitanya@gmail.com">Email ↗</a>
           </div>
         </section>
 

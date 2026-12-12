@@ -1,6 +1,6 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
-const commands = [['Home','#top'],['Experience','#experience'],['Projects','#projects'],['Skills','#skills'],['Credentials','#credentials'],['Resume PDF','/Chaitanya_Resume.pdf'],['LinkedIn','https://www.linkedin.com/in/chaitanya-allamsetti'],['GitHub','https://github.com/Chaitanya1339'],['Email','mailto:your.email@example.com']];
+const commands = [['Home','#top'],['Experience','#experience'],['Projects','#projects'],['Skills','#skills'],['Credentials','#credentials'],['Resume PDF','https://drive.google.com/file/d/13L_iAJRNKUhpuBkrDpdpjp1_rex316gM/view?usp=sharing'],['LinkedIn','https://www.linkedin.com/in/chaitanya-allamsetti'],['GitHub','https://github.com/Chaitanya1339'],['Email','mailto:a65.chaitanya@gmail.com']];
 
 export default function HeaderActions() {
   const [query, setQuery] = useState('');
