@@ -43,7 +43,7 @@ export default function Home() {
           <h1 id="name">Allamsetti Chaitanya</h1>
           <p className="summary">Full stack engineer with 4+ years of experience building high-conversion Next.js and React storefronts and modernizing enterprise Angular applications. I also engineer privacy-first local RAG assistants that turn internal documents into grounded, actionable answers.</p>
           <div className="links">
-            <a className="primary" href="/Chaitanya_Resume.pdf">Resume PDF ↗</a>
+            <a className="primary" href="https://drive.google.com/file/d/13L_iAJRNKUhpuBkrDpdpjp1_rex316gM/view?usp=sharing">Resume PDF ↗</a>
             <a href="https://www.linkedin.com/in/chaitanya-allamsetti">LinkedIn ↗</a>
             <a href="https://github.com/Chaitanya1339">GitHub ↗</a>
             <a href="mailto:your.email@example.com">Email ↗</a>
