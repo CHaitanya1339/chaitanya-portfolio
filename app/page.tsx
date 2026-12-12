@@ -2,26 +2,26 @@ import HeaderActions from '../components/HeaderActions';
 import { Reveal, RevealGroup } from '../components/Reveal';
 
 const clients = [
- ['HP — Storefront Architecture & Performance',[
- 'Re-architected a legacy 3-step Adobe Commerce checkout into a single-step Next.js flow (est. 5–12% conversion uplift).',
- 'Migrated PWA storefront routes to Next.js App Router (Server & Client Components) and configured Akamai CDN routing across coexisting platforms.',
- 'Split oversized GraphQL queries to stay under Adobe API Mesh’s 2,048-character limit (est. 30–40% payload reduction).',
- 'Built HawkSearch autocomplete with React Query (60s stale cache + on-demand refresh), cutting redundant API calls by est. 45% and speeding up lookups by est. 35%.',
- 'Standardized data fetching across 3 React modules via shared API utilities and benchmarked Adobe Edge Delivery Services (EDS) vs. Next.js SSR.']],
- ['Internal Client — Private Local RAG Knowledge Assistant (Jan 2026 – Jul 2026)',[
- 'Built a privacy-first, air-gapped local RAG assistant powered by Ollama (qwen2.5) for querying internal PDFs with zero external data transfer.',
- 'Implemented semantic PDF chunking, bge-m3 embeddings, ChromaDB vector storage, and a top-10 hybrid vector/BM25/fuzzy ranking pipeline returning grounded inline source citations.']],
- ['Exelon — Enterprise Frontend Modernization',[
- 'Upgraded a 12-service enterprise Angular application from v14 to v20, adopting Signals, SSR, and hydration.',
- 'Built a multi-tenant Contentstack CMS workflow consolidating 4 repositories into 1 shared codebase across 4 operating companies, and delivered 2 modular frontend apps across 6 operating companies in 4 months.']],
- ['Deloitte Internal — Operational Tooling',['Built Angular and Node.js internal tools for ~5,000 employees, reducing manual workflow turnaround by est. 25–35%.']]
+  ['HP — Storefront Architecture & Performance', [
+    'Re-architected a legacy 3-step Adobe Commerce checkout into a single-step Next.js flow (est. 5–12% conversion uplift).',
+    'Migrated PWA storefront routes to Next.js App Router (Server & Client Components) and configured Akamai CDN routing across coexisting platforms.',
+    'Split oversized GraphQL queries to stay under Adobe API Mesh’s 2,048-character limit (est. 30–40% payload reduction).',
+    'Built HawkSearch autocomplete with React Query (60s stale cache + on-demand refresh), cutting redundant API calls by est. 45% and speeding up lookups by est. 35%.',
+    'Standardized data fetching across 3 React modules via shared API utilities and benchmarked Adobe Edge Delivery Services (EDS) vs. Next.js SSR.']],
+  ['Internal Client — Private Local RAG Knowledge Assistant ', [
+    'Built a privacy-first, air-gapped local RAG assistant powered by Ollama (qwen2.5) for querying internal PDFs with zero external data transfer.',
+    'Implemented semantic PDF chunking, bge-m3 embeddings, ChromaDB vector storage, and a top-10 hybrid vector/BM25/fuzzy ranking pipeline returning grounded inline source citations.']],
+  ['Exelon — Enterprise Frontend Modernization', [
+    'Upgraded a 12-service enterprise Angular application from v14 to v20, adopting Signals, SSR, and hydration.',
+    'Built a multi-tenant Contentstack CMS workflow consolidating 4 repositories into 1 shared codebase across 4 operating companies, and delivered 2 modular frontend apps across 6 operating companies in 4 months.']],
+  ['Deloitte Internal — Operational Tooling', ['Built Angular and Node.js internal tools for ~5,000 employees, reducing manual workflow turnaround by est. 25–35%.']]
 ] as const;
 const projects = [
- {name:'Private Local RAG Knowledge Assistant (2026)',description:'Local-first document intelligence pipeline using semantic PDF chunking, bge-m3, ChromaDB, hybrid vector/BM25/fuzzy top-10 ranking, and Ollama (qwen2.5) with inline citations.',tags:['Ollama','ChromaDB','bge-m3','RAG','BM25']},
- {name:'Solar Rooftop Calculator',description:'Interactive web app modeling rooftop panel placement, sunlight exposure, installation ROI, and breakeven timelines.',tags:['Angular','Google Solar API']},
- {name:'Secure Attendance Management System',description:'Full-stack role-based attendance tracking platform with access control and streamlined reporting.',tags:['Node.js','MongoDB','Redis','WebSockets','JWT']}
+  { name: 'Private Local RAG Knowledge Assistant (2026)', description: 'Local-first document intelligence pipeline using semantic PDF chunking, bge-m3, ChromaDB, hybrid vector/BM25/fuzzy top-10 ranking, and Ollama (qwen2.5) with inline citations.', tags: ['Ollama', 'ChromaDB', 'bge-m3', 'RAG', 'BM25'] },
+  { name: 'Solar Rooftop Calculator', description: 'Interactive web app modeling rooftop panel placement, sunlight exposure, installation ROI, and breakeven timelines.', tags: ['Angular', 'Google Solar API'] },
+  { name: 'Secure Attendance Management System', description: 'Full-stack role-based attendance tracking platform with access control and streamlined reporting.', tags: ['Node.js', 'MongoDB', 'Redis', 'WebSockets', 'JWT'] }
 ];
-const skills = [['Frontend','Next.js, React, Angular (v14–20), TypeScript, JavaScript, React Query, SSR'],['GenAI / RAG','RAG Pipelines, ChromaDB, Ollama, bge-m3, Hybrid Search (Vector + BM25)'],['Backend & APIs','Node.js, GraphQL, Spring Boot, Java, REST APIs, DocumentDB'],['Platforms','Adobe Commerce, Akamai CDN, Contentstack CMS, Git']];
+const skills = [['Frontend', 'Next.js, React, Angular (v14–20), TypeScript, JavaScript, React Query, SSR'], ['GenAI / RAG', 'RAG Pipelines, ChromaDB, Ollama, bge-m3, Hybrid Search (Vector + BM25)'], ['Backend & APIs', 'Node.js, GraphQL, Spring Boot, Java, REST APIs, DocumentDB'], ['Platforms', 'Adobe Commerce, Akamai CDN, Contentstack CMS, Git']];
 
 export default function Home() {
   return (
@@ -30,9 +30,9 @@ export default function Home() {
         <div className="shell header-inner">
           <a className="brand" href="#top"><span>~/</span>chaitanya</a>
           <nav aria-label="Main navigation">
-            <a href="#experience">experience</a>
-            <a href="#projects">projects</a>
-            <a href="#skills">skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
           </nav>
           <HeaderActions />
         </div>
@@ -74,7 +74,7 @@ export default function Home() {
           </section>
 
           <section id="projects">
-            <Reveal as="h2">Selected Projects</Reveal>
+            <Reveal as="h2">Projects</Reveal>
             <div className="projects">
               {projects.map((project, index) => (
                 <Reveal as="article" className="project" key={project.name} step={index + 1}>
